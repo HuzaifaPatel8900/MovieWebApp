@@ -1,0 +1,4 @@
+export const ENDPOINT = "https://www.omdbapi.com/?t="
+export const API_KEY = "928009d5"
+export const TMDB_API_KEY = "d1b942faa2da58baca3bec1683c98353"
+export const TMDB_API_READ_ACCESS_TOKEN = 'eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkMWI5NDJmYWEyZGE1OGJhY2EzYmVjMTY4M2M5ODM1MyIsIm5iZiI6MTc4Mjk3NjM0Ny43OCwic3ViIjoiNmE0NjBmNWI3NTg2Y2NkODgyZjFjNTkyIiwic2NvcGVzIjpbImFwaV9yZWFkIl0sInZlcnNpb24iOjF9.F8UGQHe8fV_a0hLJ2OemOaHv0ws-IxvvGx9I9HkIpFg'
